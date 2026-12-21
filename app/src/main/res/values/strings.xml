@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">墨页</string>
+    <string name="benchmark_failed">基准失败：%1$s</string>
+    <string name="benchmark_running">正在生成固定百万字数据集并测量…</string>
+    <string name="backup_in_progress">正在写入并校验外部备份，请稍候。</string>
+    <string name="backup_directory_unavailable">备份目录不可用或授权已失效，请重新选择可读写目录。</string>
+    <string name="backup_preferences_failed">备份设置未能保存，请检查本机剩余空间。</string>
+    <string name="backup_write_failed">无法写入目标文件，请检查目录权限和剩余空间。</string>
+    <string name="backup_verify_failed">备份回读或完整性校验失败，本次不记为成功。</string>
+    <string name="backup_too_large">完整备份超过本版 64 MB 上限，未记录为成功。请先使用其他导出方式保留资料。</string>
+</resources>

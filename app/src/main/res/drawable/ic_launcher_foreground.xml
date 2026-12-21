@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Open warm rice-paper manuscript inside 66dp safe zone -->
+    <path
+        android:fillColor="#F7F3E8"
+        android:pathData="M31,34Q43,30 54,36Q65,30 77,34L77,73Q65,69 54,75Q43,69 31,73Z" />
+    <!-- Spine & ink lines -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,36L54,74M37,43Q44,41 49,44M37,51Q44,49 49,52M37,59Q44,57 49,60M59,43Q65,41 71,43M59,51Q65,49 71,51"
+        android:strokeColor="#235343"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+    <!-- Brass fountain/brush nib -->
+    <path
+        android:fillColor="#C69255"
+        android:pathData="M59,68L63,58L74,45L79,50L68,63Z" />
+    <!-- Cinnabar red seal stamp -->
+    <path
+        android:fillColor="#B44334"
+        android:pathData="M66,65h8v8h-8z" />
+</vector>
